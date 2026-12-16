@@ -1,0 +1,16 @@
+mcp
+langchain[mcp]
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+ipykernel
+ragas
+datasets
+python-dotenv
+sentence-transformers
+faiss-cpu
